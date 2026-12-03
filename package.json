@@ -19,7 +19,7 @@
   "license": "UNLICENSED",
   "dependencies": {
     "@whiskeysockets/baileys": "^7.0.0-rc14",
-    "whatsauto.js": "^2.3.3"
+    "whatsauto.js": "^2.4.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
